@@ -15,4 +15,4 @@ if entrada == 'E' and senha_digitada == senha_permitida:
 else: 
     print('Sair')
 
-#if só vai ser executado se a linha for True , for uma linha 
+#if só vai ser executado se a linha for True , for uma linha verdadeira 
